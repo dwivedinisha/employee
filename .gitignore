@@ -6,3 +6,7 @@ frontend/dist
 backend/dist
 .vite
 .DS_Store
+.env
+backend/.env
+frontend/.env
+node_modules
